@@ -1,0 +1,30 @@
+name: app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  lucide_flutter: ^0.545.0   # stable version on pub.dev
+  image_picker: ^1.1.2       # ✅ for choosing profile photos from gallery
+  url_launcher: ^6.3.0       # ✅ for calling/SMS in emergency contacts
+  intl: ^0.19.0              # ✅ for date formatting
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  # If you later add images, uncomment and point to your folder:
+  # assets:
+  #   - assets/
